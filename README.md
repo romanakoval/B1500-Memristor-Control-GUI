@@ -129,7 +129,9 @@ FORM establishes an initial conductive switching path where necessary; SET lower
 
 ![Stepped ramps and corresponding I–V characteristic](docs/images/ramp_principle.png)
 
-![HRSMU operating controls](docs/images/hrsmu_overview.png)
+<p align="center">
+  <img src="docs/images/hrsmu_overview.png" width="80%" alt="HRSMU ramps">
+</p>
 
 | Parameter | Meaning |
 | --- | --- |
@@ -151,11 +153,15 @@ Configure SET and RESET (or FORM and RESET), enter the number of cycles and star
 
 Incremental step pulse programming uses resistance readback after programming pulses to approach selected resistance targets. The available implementation uses two fixed voltage increments, coarse and fine. Select a single target, comma-separated list or linear/logarithmic range in ohms (including endpoints; check preview). Positive SET decreases resistance and negative RESET increases resistance for the original device polarity.
 
-<img src="docs/images/ispp_flowchart.png" alt="Coarse/fine ISPP decision flow" width="50%">
+<p align="center">
+    <img src="docs/images/ispp_flowchart.png" alt="Coarse/fine ISPP decision flow" width="50%">
+</p>
 
 The absolute fractional error is `abs(R - Rtarget) / Rtarget`. Outside the coarse tolerance band use the coarse increment; inside it use the fine increment. Within the fine tolerance the target is accepted. If the measured resistance leaves the coarse band, coarse programming resumes. The amplitude limit and maximum attempts bound the search, not electrical current.
 
-<img src="docs/images/pulse_sequence.png" alt="Write-read pulse sequence and timing" width="80%">
+<p align="center">
+    <img src="docs/images/pulse_sequence.png" alt="Write-read pulse sequence and timing" width="80%">
+</p>
 
 | Setting | Function |
 | --- | --- |
