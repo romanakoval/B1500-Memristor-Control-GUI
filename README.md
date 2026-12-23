@@ -151,11 +151,11 @@ Configure SET and RESET (or FORM and RESET), enter the number of cycles and star
 
 Incremental step pulse programming uses resistance readback after programming pulses to approach selected resistance targets. The available implementation uses two fixed voltage increments, coarse and fine. Select a single target, comma-separated list or linear/logarithmic range in ohms (including endpoints; check preview). Positive SET decreases resistance and negative RESET increases resistance for the original device polarity.
 
-![Coarse/fine ISPP decision flow](docs/images/ispp_flowchart.png)
+<img src="docs/images/ispp_flowchart.png" alt="Coarse/fine ISPP decision flow" width="50%">
 
 The absolute fractional error is `abs(R - Rtarget) / Rtarget`. Outside the coarse tolerance band use the coarse increment; inside it use the fine increment. Within the fine tolerance the target is accepted. If the measured resistance leaves the coarse band, coarse programming resumes. The amplitude limit and maximum attempts bound the search, not electrical current.
 
-![Write-read pulse sequence and timing](docs/images/pulse_sequence.png)
+<img src="docs/images/pulse_sequence.png" alt="Write-read pulse sequence and timing" width="80%">
 
 | Setting | Function |
 | --- | --- |
@@ -175,9 +175,9 @@ The absolute fractional error is `abs(R - Rtarget) / Rtarget`. Outside the coars
 
 Read plateau duration is `t_settle + (N_read − 1) × t_sample + t_avg`; edges and overhead add time. Resistance is estimated using mean current. Start with validated device-safe settings, inspect the target preview, press **Start ISPP**, monitor error and resistance, and use **Interrupt safely** if necessary. A target may fail to converge. No programmable WGFMU current compliance is available; use independent protection.
 
-![Synthetic three-panel ISPP output](docs/images/ispp_example.png)
+![Synthetic three-panel ISPP output](Post-measurement%20Analysis/examples/exported_example_figures/ispp/ispp_multiple_targets.png)
 
-*Synthetic illustration only: error, programming voltage and resistance progression. Not experimental data or a guaranteed convergence result.*
+*Synthetic multi-target ISPP example plotted using `Plot_ISPP.m` from the Post-measurement Analysis package: error, programming voltage and resistance progression. Not experimental data or a guaranteed convergence result.*
 
 Background reading: [Alibart et al., Nanotechnology 23, 075201 (2012)](https://doi.org/10.1088/0957-4484/23/7/075201) and [Pérez et al., Electronics 10, 1084 (2021)](https://doi.org/10.3390/electronics10091084).
 
