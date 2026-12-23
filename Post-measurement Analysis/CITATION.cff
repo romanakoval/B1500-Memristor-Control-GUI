@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: For academic use, please cite the preferred reference (the author’s MSc thesis)
+  and identify this software version.
+title: 'B1500 Memristor Control GUI: Post-measurement Analysis'
+type: software
+authors:
+- given-names: Roman
+  family-names: Koval
+  affiliation: Quantum Integration Technology group, Department of Quantum and Computer
+    Engineering, Delft University of Technology (TU Delft), and QuTech, Delft, the
+    Netherlands
+license: MIT
+abstract: MATLAB tools for memristor cycle-to-cycle characterisation, resistance-time
+  analysis and ISPP programming visualisation.
+keywords:
+- memristor
+- ReRAM
+- MATLAB
+- Keysight B1500A
+- ISPP
+preferred-citation:
+  type: thesis
+  authors:
+  - family-names: Koval
+    given-names: Roman
+  title: Memristor-based Precision Voltage Generation for Spin-qubit Biasing at 4
+    K
+  year: 2026
+  institution:
+    name: Delft University of Technology
+  thesis-type: Master’s thesis
+  url: https://resolver.tudelft.nl/uuid:84fefa8f-f239-4450-9e0b-2b1721b5753e

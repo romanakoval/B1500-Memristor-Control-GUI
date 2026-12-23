@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: If you use this software or its output in academic work, please
+  cite the preferred reference (the author’s MSc thesis). Please also identify the
+  software version used.
+title: B1500 Memristor Control GUI
+type: software
+authors:
+- family-names: Koval
+  given-names: Roman
+  affiliation: Delft University of Technology (TU Delft), QuTech
+version: '6.15_REDUCED'
+license: GPL-3.0-only
+preferred-citation:
+  type: thesis
+  authors:
+  - family-names: Koval
+    given-names: Roman
+  title: Memristor-based Precision Voltage Generation for Spin-qubit Biasing at 4
+    K
+  year: 2026
+  institution:
+    name: Delft University of Technology
+  thesis-type: Master’s thesis
+  url: https://resolver.tudelft.nl/uuid:84fefa8f-f239-4450-9e0b-2b1721b5753e
