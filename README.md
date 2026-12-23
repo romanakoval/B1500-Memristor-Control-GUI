@@ -127,10 +127,12 @@ Hover over the small question marks for contextual help. In annotated screenshot
 
 FORM establishes an initial conductive switching path where necessary; SET lowers the resistance and RESET increases it. Each operation has independent signed stop voltage, voltage increment and current compliance. Current is measured at discrete voltage steps and resistance checks are taken around the operation. For the original bipolar devices, SET was positive and RESET negative; verify the convention for your own DUT.
 
-![Stepped ramps and corresponding I–V characteristic](docs/images/ramp_principle.png)
+<p align="center">
+  <img src="docs/images/ramp_principle.png" width="80%" alt="Stepped ramps and corresponding I–V characteristic">
+</p>
 
 <p align="center">
-  <img src="docs/images/hrsmu_overview.png" width="80%" alt="HRSMU ramps">
+  <img src="docs/images/hrsmu_overview.png" width="100%" alt="HRSMU ramps">
 </p>
 
 | Parameter | Meaning |
@@ -160,7 +162,7 @@ Incremental step pulse programming uses resistance readback after programming pu
 The absolute fractional error is `abs(R - Rtarget) / Rtarget`. Outside the coarse tolerance band use the coarse increment; inside it use the fine increment. Within the fine tolerance the target is accepted. If the measured resistance leaves the coarse band, coarse programming resumes. The amplitude limit and maximum attempts bound the search, not electrical current.
 
 <p align="center">
-    <img src="docs/images/pulse_sequence.png" alt="Write-read pulse sequence and timing" width="80%">
+    <img src="docs/images/pulse_sequence.png" alt="Write-read pulse sequence and timing" width="60%">
 </p>
 
 | Setting | Function |
